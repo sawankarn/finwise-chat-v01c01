@@ -1,4 +1,4 @@
-# 📗 Volume 1 · Chapter 1: The AI Engineer's New World
+﻿# 📗 Volume 1 · Chapter 1: The AI Engineer's New World
 
 # FinWise Chat
 
@@ -219,4 +219,19 @@ If you don't want to use Gemini or don't have internet access, you can run the a
 
 ---
 
-_Next: [Chapter 2 — Talking to Intelligence: Prompts & Models](../../chapter2/finwise-chat-v01c02/README.md)_
+## Next Chapter
+
+Continue your journey with the next project in the series:
+
+| | Details |
+|---|---|
+| **Chapter**    | Chapter 2: Talking to Intelligence - Prompts and Models |
+| **GitHub**     | [https://github.com/sawankarn/finwise-chat-v01c02](https://github.com/sawankarn/finwise-chat-v01c02) |
+| **Repository** | finwise-chat-v01c02 |
+
+Clone and get started:
+
+    git clone https://github.com/sawankarn/finwise-chat-v01c02.git
+    cd finwise-chat-v01c02
+
+> Keep building - each chapter unlocks new AI superpowers for your FinWise app!
